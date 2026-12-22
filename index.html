@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Automobiles</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #111;
+            color: white;
+        }
+
+        header {
+            background-color: black;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            color: red;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: red;
+        }
+
+        .home {
+            text-align: center;
+            padding: 80px 20px;
+            background-color: #222;
+        }
+
+        .home h2 {
+            font-size: 45px;
+            color: red;
+        }
+
+        .home p {
+            font-size: 20px;
+        }
+
+        .cars {
+            text-align: center;
+            padding: 30px;
+        }
+
+        .cars h2 {
+            color: red;
+            font-size: 35px;
+        }
+
+        .car-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .car {
+            background-color: #252525;
+            width: 350px;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .car img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .car h3 {
+            color: red;
+        }
+
+        .about {
+            background-color: #222;
+            text-align: center;
+            padding: 35px;
+        }
+
+        footer {
+            background-color: black;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Automobiles</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#cars">Supercars</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section class="home" id="home">
+        <h2>Welcome to Automobiles</h2>
+        <p>Drive the Dream. Live the Passion.</p>
+        <p>Explore the world of luxury and supercars.</p>
+    </section>
+
+    <section class="cars" id="cars">
+
+        <h2>Our Supercars</h2>
+
+        <div class="car-container">
+
+            <div class="car">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70"
+                     alt="Luxury Porsche sports car">
+
+                <h3>Porsche 911</h3>
+
+                <p>
+                    Porsche is famous for its stylish design,
+                    outstanding performance and speed.
+                </p>
+            </div>
+
+            <div class="car">
+                <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7"
+                     alt="Luxury sports car">
+
+                <h3>Luxury Sports Car</h3>
+
+                <p>
+                    Experience powerful engines,
+                    modern technology and amazing design.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Automobiles</h2>
+
+        <p>
+            Automobiles are an important part of modern life.
+            They provide transportation, comfort and speed.
+            Supercars represent advanced engineering,
+            luxury and innovation.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Automobiles Website | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
